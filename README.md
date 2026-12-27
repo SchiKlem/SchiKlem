@@ -1,6 +1,6 @@
 <img src="assets/schiklem.svg" width="100%" alt="SchiKlem, geschrieben in ein rotes Mangekyō-Auge, das sich dreht.">
 
-Ich lerne Fachinformatiker für Anwendungsentwicklung und baue nebenbei Discord-Bots, Webseiten und Programme, die niemand bestellt hat.
+Ich baue nebenbei Discord-Bots, Webseiten und Programme, die niemand bestellt hat.
 
 Das hier sind echte Projekte, und sie fallen mit der Physik aus einem davon:
 
