@@ -19,7 +19,8 @@ const windows = [
   { id: 'gamehub', x: 690, drop: 0.1 },
   { id: 'gluecksrad', x: 60, drop: 0.55 },
   { id: 'gta', x: 1590, drop: 0.95 },
-  { id: 'bot', x: 1660, drop: 1.5 },
+  { id: 'bordkarte', x: 1000, drop: 1.25 }, // liegt hinter der BadUI Gallery und taucht erst beim Wurf auf
+  { id: 'overlay', x: 1650, drop: 1.5 },
   { id: 'konsole', x: 40, drop: 1.95 },
   { id: 'badui', x: 985, drop: 2.5 },
 ].map((w) => ({ ...w, w: mass[w.id][0], h: mass[w.id][1], y: FLOOR - mass[w.id][1] }));
